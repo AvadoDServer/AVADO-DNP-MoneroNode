@@ -18,8 +18,8 @@ FROM --platform=linux/amd64 ${DEBIAN_IMAGE} AS monero
 # F0AF 4D46 2A0B DF92). The same hash is in the GitHub release notes of
 # v0.18.5.4. A different download fails the build. To update: change both
 # lines together.
-ARG MONERO_VERSION=v0.18.5.4
-ARG MONERO_SHA256=ba2928962c101b609434bf8c1b43ad59ebe96c5525977284ca599d8bf0f02d10
+ARG MONERO_VERSION=v0.18.5.5
+ARG MONERO_SHA256=143522112e46ff2a878e96986302da732fa51a34411e4a3a75e75c3775f82978
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl bzip2 \
     && rm -rf /var/lib/apt/lists/*
